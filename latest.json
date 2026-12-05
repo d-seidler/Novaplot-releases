@@ -1,5 +1,22 @@
 {
-  "version": "0.0.6",
-  "url": "https://github.com/d-seidler/UniPlot-releases/releases/tag/v0.0.6",
-  "notes": ""
+  "version": "0.0.7",
+  "url": "https://github.com/d-seidler/UniPlot-releases/releases/tag/v0.0.7",
+  "notes": "## Changes in 0.0.7 (2026-12-05)\n\nHighlights: UniPlot updates itself (a popup at start downloads the new version, checks it and\nrestarts into it); Report a bug sends the report directly as a public issue, also without a\nGitHub account, and reports written offline are sent at the next start; diffraction reference\nlines from CIF crystal structures and pole figure corrections; generated axis titles and legend\nnames follow the data; frozen header rows and a remembered sort in worksheets; typed command\narguments in the palette, menus and MCP; worked guide examples.\n\n### Added\n- Report a bug sends the report directly as a public GitHub issue; offline reports are sent at the next start.\n- Installed copies of UniPlot can download a verified update and restart from the release\n  notes at startup or Help › Check for updates. Preferences › Updates can download updates\n  automatically or turn off the daily check.\n- Windows and Linux CI runs capture the demo graph, worksheet, workspace canvas, Help,\n  Plot Setup and Preferences as downloadable PNGs.\n- **Pole figure corrections** under Analysis → Diffraction. Subtract a constant or off-peak\n  column, divide by a random reference curve or cosine model, and average symmetry-equivalent\n  azimuths. Find pole reads the corrected intensity from the optional result map.\n- **Follow the data** restores generated axis titles and legend names. The inspector shows\n  their link to the data, and editing the text clears it. Scale all line widths can also\n  include bar outlines and symbol sizes, in the dialog or through MCP.\n- **Diffraction reference lines:** Open or paste a CIF crystal structure to calculate powder\n  sticks at the scan wavelength. The options pane shows the phase and the result table lists\n  Miller indices, d-spacings and relative intensities.\n- **Worksheet views:** Choose Data → Freeze header rows only to keep the labels and sparklines\n  visible while all data cells scroll. Projects now remember each sheet's sort column and\n  direction. Undo and redo restore the pane setting and the previous sort arrow.\n- Scale fonts and line widths, choose or save styles, go to a worksheet row, set display digits, convert units, and fill columns using typed command arguments. The command palette edits them inline, menus and shortcuts remember the last successful values, and MCP exposes the same inputs through `list_commands` and `run_command`.\n- **Worked guide examples** for the fit workbench (single, global and surface fits), the\n  analysis pane, the results panel, worksheet row filters and graph styles.\n\n### Fixed\n- Bug reports, feature requests and README download links now open the public GitHub repository.\n- Styles saved as the new-graph default now match plots by kind and occurrence in each layer.\n- **Projects between computers (#20):** note links, formula references and plot sources\n  resolve equivalent Unicode spellings. Reopening a saved project after a move updates its\n  recent-file entry and restores its window layout and import options for folders moved with it.\n- Statistics reports carry measurement units on estimates, intervals, sums of squares,\n  cluster centres and survival times. Conclusions use the worksheet's number format.\n- Multi-peak fits distinguish repeated colours with line patterns. Refit in a fitted\n  curve's inspector restores its original parameter starts and bounds.\n- **Signal analysis choices:** Window and Detrend use labelled drop-downs, and “Made by”\n  shows labels such as Hann and Constant (mean). Existing projects keep their settings.\n- **Analysis previews from a graph:** the preview uses the visible X range or the range\n  between cursors A and B, matching the analysis when applied.\n\n### Development\n- Issues reported by testers in the public repository `UniPlot-releases` are copied every hour\n  into the development repository (label `tester`), with their comments\n  (`.github/workflows/sync-tester-issues.yml`).\n- Report relay (`scripts/report-relay/relay.py`): a small service on the maintainer's NAS turns\n  reports sent from UniPlot into issues in `UniPlot-releases`; the app holds no token.\n\n",
+  "assets": {
+    "macos": {
+      "url": "https://github.com/d-seidler/UniPlot-releases/releases/download/v0.0.7/UniPlot-macos-universal.zip",
+      "sha256": "d15aa5f0d729c979215ae8eb31e848fbe751a129e0aaff77245e58cad3e72662",
+      "size": 38905253
+    },
+    "windows": {
+      "url": "https://github.com/d-seidler/UniPlot-releases/releases/download/v0.0.7/UniPlot-windows-x64.zip",
+      "sha256": "f601849fd384cea3f70e6e0b0a72528e5816c15b8548af4823bdf5e70b9e7a4e",
+      "size": 20005553
+    },
+    "linux": {
+      "url": "https://github.com/d-seidler/UniPlot-releases/releases/download/v0.0.7/UniPlot-linux-x64.tar.gz",
+      "sha256": "204e132cf4422a30fe4cb92ddc8a43934b10c385ff23665534516cb29b8403b5",
+      "size": 21883468
+    }
+  }
 }
