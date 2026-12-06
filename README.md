@@ -1,17 +1,8 @@
-# Novaplot downloads
+# Novaplot downloads — moved
 
-Novaplot (formerly UniPlot) is a scientific plotting and data analysis program written in pure
-Rust. This repository holds its releases: get the newest one from
-[Releases](https://github.com/d-seidler/Novaplot-releases/releases/latest).
+Novaplot (formerly UniPlot) is now released from its main repository:
+**[github.com/d-seidler/Novaplot](https://github.com/d-seidler/Novaplot)**, with the downloads on its
+[Releases page](https://github.com/d-seidler/Novaplot/releases/latest) and issues at
+[d-seidler/Novaplot/issues](https://github.com/d-seidler/Novaplot/issues).
 
-| System | File |
-|---|---|
-| macOS 11+ (Apple Silicon and Intel) | [UniPlot-macos-universal.zip](https://github.com/d-seidler/Novaplot-releases/releases/latest/download/UniPlot-macos-universal.zip) |
-| Windows 10/11 (64 bit) | [UniPlot-windows-x64.zip](https://github.com/d-seidler/Novaplot-releases/releases/latest/download/UniPlot-windows-x64.zip) |
-| Linux (x86-64) | [UniPlot-linux-x64.tar.gz](https://github.com/d-seidler/Novaplot-releases/releases/latest/download/UniPlot-linux-x64.tar.gz) |
-
-The newest release still carries the old file names; from the next release on they are named
-`Novaplot-…`.
-
-`latest.json` names the newest version; Novaplot reads it to tell you when an update is
-available and installs it.
+This repository holds the early test versions up to 0.0.9 and is archived.
